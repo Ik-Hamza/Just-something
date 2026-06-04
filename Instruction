@@ -1,1 +1,2 @@
 Just a guide to help go through the code
+The main File should end with ".py" so it can be picked up by streamlit
